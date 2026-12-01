@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Torvex Wallet</title>
+    <meta
+      name="description"
+      content="Download Torvex Wallet for Windows or Android. Keys stay on the device."
+    />
+    <link rel="icon" href="mark.png" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="brand-field" aria-hidden="true">
+      <div class="brand-glow"></div>
+      <div class="brand-pattern" id="brand-pattern"></div>
+    </div>
+    <header class="top">
+      <a class="brand" href="#wallet">
+        <img src="mark.png" alt="" width="42" height="42" />
+        <span>Torvex Wallet</span>
+      </a>
+      <nav>
+        <a href="#wallet">Wallet</a>
+        <a href="#download">Download</a>
+        <a href="#security">Security</a>
+        <a href="#support">Support</a>
+        <a href="#about">About us</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="wallet">
+        <div class="copy">
+          <p class="eyebrow">Windows and Android</p>
+          <h1>Keep your wallet on your own device</h1>
+          <p class="lede">
+            Download Torvex Wallet for Windows or Android.<br />
+            Keys stay on the device.
+          </p>
+          <div class="actions">
+            <a class="btn solid" href="#download">Download for Windows</a>
+            <a class="btn ghost" href="#download">Download for Android</a>
+          </div>
+          <ul class="pills">
+            <li class="eth">Ethereum</li>
+            <li class="tron">TRON</li>
+            <li class="btc">Bitcoin</li>
+          </ul>
+        </div>
+
+        <article class="preview" aria-label="Torvex Wallet preview">
+          <div class="preview-head">
+            <img src="mark.png" alt="" width="46" height="46" />
+            <strong>TorvexWallet</strong>
+          </div>
+          <p class="balance">€4,820.00</p>
+          <ul class="assets">
+            <li>
+              <span class="asset-name"><i class="gem eth"></i>ETH</span>
+              <span class="asset-bal"><b>1.25</b><small>€2,450.00</small></span>
+            </li>
+            <li>
+              <span class="asset-name"><i class="gem tron"></i>TRON</span>
+              <span class="asset-bal"><b>5,000</b><small>€870.00</small></span>
+            </li>
+            <li>
+              <span class="asset-name"><i class="gem usdt"></i>USDT</span>
+              <span class="asset-bal"><b>1,500.00</b><small>€1,500.00</small></span>
+            </li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="facts" aria-label="Wallet facts">
+        <div>
+          <strong>2</strong>
+          <span>Windows and Android</span>
+          <p>iOS is coming soon.</p>
+        </div>
+        <div>
+          <strong>3</strong>
+          <span>Ethereum, TRON and Bitcoin</span>
+          <p>Ethereum is shown on Etherscan, TRON on Tronscan, and Bitcoin on Blockchain.</p>
+        </div>
+        <div>
+          <strong>On your device</strong>
+          <span>Keys stay on the device</span>
+        </div>
+      </section>
+
+      <section class="panel" id="download">
+        <h2>Download</h2>
+        <p class="lede">
+          Install the Windows app or the Android app from this site. The recovery phrase is created
+          on that device and is not sent here.
+        </p>
+        <div class="downloads">
+          <a class="file" href="downloads/TorvexWallet-Setup.exe">
+            <span>Windows</span>
+            <strong>TorvexWallet-Setup.exe</strong>
+          </a>
+          <a class="file" href="downloads/TorvexWallet.apk">
+            <span>Android</span>
+            <strong>TorvexWallet.apk</strong>
+          </a>
+        </div>
+        <p class="note">The installer files are published here with the first public release.</p>
+      </section>
+
+      <section class="panel" id="security">
+        <h2>Security</h2>
+        <ul class="points">
+          <li>The password and recovery phrase stay on the computer or the phone.</li>
+          <li>This website does not ask for them and does not store them.</li>
+          <li>Ethereum, TRON, and Bitcoin balances are read from the public networks.</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand foot-brand" href="#wallet">
+        <img src="mark.png" alt="" width="28" height="28" />
+        <span>Torvex Wallet</span>
+      </a>
+      <div class="foot-boxes">
+        <section id="support">
+          <h2>Support</h2>
+          <p>If something goes wrong, email support. Do not send a recovery phrase or a password.</p>
+          <a class="mail" href="mailto:support@torvexwall.com">support@torvexwall.com</a>
+        </section>
+        <section id="about">
+          <h2>About us</h2>
+          <p>
+            Torvex Wallet is a wallet for Windows and Android. It keeps Ethereum, TRON, and Bitcoin
+            on the device and shows balances in euro. The recovery phrase stays on that device.
+          </p>
+        </section>
+      </div>
+    </footer>
+    <script>
+      const pattern = document.getElementById('brand-pattern')
+      for (let row = 0; row < 16; row += 1) {
+        const line = document.createElement('div')
+        line.className = 'brand-row'
+        line.style.marginLeft = row % 2 === 0 ? '0' : '92px'
+        for (let column = 0; column < 7; column += 1) {
+          const item = document.createElement('span')
+          const mark = document.createElement('img')
+          mark.src = 'mark.png'
+          mark.alt = ''
+          item.append(mark, document.createTextNode('Torvex Wallet'))
+          line.append(item)
+        }
+        pattern.append(line)
+      }
+    </script>
+  </body>
+</html>
